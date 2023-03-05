@@ -2,65 +2,65 @@ Welcome to the AE.ScreenWorker wiki!
 
 ## Functions
 ### Mouse 
-[MouseMove](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki)<br>
-[MouseDown](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki)<br>
-[MouseUp](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki)<br>
-[MouseClick](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki)<br>
+[MouseMove](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki/MouseMoveAction)<br>
+[MouseDown](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki/MouseDownAction)<br>
+[MouseUp](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki/MouseUpAction)<br>
+[MouseClick](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki/MouseClickAction)<br>
 ### Keyboard
-[KeyEvent](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki)<br>
-[AddKeyEvent](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki)<br>
+[KeyEvent](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki/KeyEventAction)<br>
+[AddKeyEvent](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki/AddKeyEventAction)<br>
 ### Cycles
-[While](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki)<br>
-[WhileGetColor](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki)<br>
-[WhileGetColorCount](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki)<br>
-[For](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki)<br>
-[ForeachColor](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki)<br>
+[While](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki/WhileAction)<br>
+[WhileGetColor](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki/WhileGetColorAction)<br>
+[WhileGetColorCount](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki/WhileGetColorCountAction)<br>
+[For](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki/ForAction)<br>
+[ForeachColor](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki/ForeachColorAction)<br>
 ### Conditions
-[If](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki)<br>
-[IfColor](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki)<br>
-[IfGetColor](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki)<br>
-[IfGetColorCount](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki)<br>
-[IfCompareNumber](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki)<br>
+[If](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki/IfAction)<br>
+[IfColor](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki/IfColorAction)<br>
+[IfGetColor](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki/IfGetColorAction)<br>
+[IfGetColorCount](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki/IfGetColorCountAction)<br>
+[IfCompareNumber](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki/IfCompareNumberAction)<br>
 ### Variable methods
-[SetNumber](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki)<br>
-[SetBoolean](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki)<br>
-[SetPoint](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki)<br>
-[SetColor](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki)<br>
-[SetText](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki)<br>
-[GetColor](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki)<br>
-[GetColorCount](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki)<br>
-[Concat](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki)<br>
-[GetArguments](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki)<br>
+[SetNumber](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki/SetNumberAction)<br>
+[SetBoolean](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki/SetBooleanAction)<br>
+[SetPoint](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki/SetPointAction)<br>
+[SetColor](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki/SetColorAction)<br>
+[SetText](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki/SetTextAction)<br>
+[GetColor](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki/GetColorAction)<br>
+[GetColorCount](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki/GetColorCountAction)<br>
+[Concat](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki/ConcatAction)<br>
+[GetArguments](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki/GetArgumentsAction)<br>
 ### Calculations
-[CalculationNumber](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki)<br>
-[CalculationBoolean](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki)<br>
-[CompareNumber](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki)<br>
-[CompareText](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki)<br>
-[IsColor](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki)<br>
+[CalculationNumber](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki/CalculationNumberAction)<br>
+[CalculationBoolean](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki/CalculationBooleanAction)<br>
+[CompareNumber](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki/CompareNumberAction)<br>
+[CompareText](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki/CompareTextAction)<br>
+[IsColor](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki/IsColorAction)<br>
 ### Ocr
-[ExtractText](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki)<br>
-[ParseNumber](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki)<br>
+[ExtractText](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki/ExtractTextAction)<br>
+[ParseNumber](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki/ParseNumberAction)<br>
 ### Game
-[GameMove](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki)<br>
-[StartTimer](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki)<br>
-[StopTimer](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki)<br>
+[GameMove](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki/GameMoveAction)<br>
+[StartTimer](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki/StartTimerAction)<br>
+[StopTimer](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki/StopTimerAction)<br>
 ### Windows
-[Copy](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki)<br>
-[Paste](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki)<br>
-[SetWindowPosition](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki)<br>
-[SetupDisplayWindow](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki)<br>
-[AddDisplayVarible](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki)<br>
-[AddDisplayImage](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki)<br>
-[UpdateDisplay](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki)<br>
+[Copy](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki/CopyAction)<br>
+[Paste](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki/PasteAction)<br>
+[SetWindowPosition](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki/SetWindowPositionAction)<br>
+[SetupDisplayWindow](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki/SetupDisplayWindowAction)<br>
+[AddDisplayVarible](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki/AddDisplayVaribleAction)<br>
+[AddDisplayImage](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki/AddDisplayImageAction)<br>
+[UpdateDisplay](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki/UpdateDisplayAction)<br>
 ### Table
-[OpenFileTable](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki)<br>
-[GetFileTableLength](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki)<br>
-[GetFileTableValue](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki)<br>
+[OpenFileTable](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki/OpenFileTableAction)<br>
+[GetFileTableLength](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki/GetFileTableLengthAction)<br>
+[GetFileTableValue](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki/GetFileTableValueAction)<br>
 ### Other
-[Delay](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki)<br>
-[InfinityDelay](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki)<br>
-[Break](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki)<br>
-[Execute](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki)<br>
-[StartProcess](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki)<br>
-[Log](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki)<br>
-[Comment](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki)<br>
+[Delay](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki/DelayAction)<br>
+[InfinityDelay](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki/InfinityDelayAction)<br>
+[Break](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki/BreakAction)<br>
+[Execute](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki/ExecuteAction)<br>
+[StartProcess](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki/StartProcessAction)<br>
+[Log](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki/LogAction)<br>
+[Comment](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki/CommentAction)<br>
