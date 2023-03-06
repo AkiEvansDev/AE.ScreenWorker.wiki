@@ -1,4 +1,4 @@
-Move mouse cursor to (**X**;**Y**) position and click.
+### Move mouse cursor to (**X**;**Y**) position and click.
 * **`X`** - position **X** on screen.
 * **`Y`** - position **Y** on screen.
 * **`Event`** - mouse button (**Left**, **Middle**, **Right**).
