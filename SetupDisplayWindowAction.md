@@ -1,4 +1,5 @@
 ### Create window for display information.
+Should be the first command in **`Main();`**
 * **`Left`** - change position **X** on screen.
 * **`Top`** - change position **Y** on screen.
 * **`Location`** - default window location (**Center**, **LeftTop**, ...).
