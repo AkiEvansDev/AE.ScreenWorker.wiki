@@ -1,4 +1,4 @@
-Generate keyboard event.
+### Generate keyboard event.
 * **`Key`** - keyboard key.
 * **`Event`** - key event type (**KeyDown**, **KeyUp**, **KeyPress**).
 * **`Extended`** - hold down a key (only for **KeyDown**).
