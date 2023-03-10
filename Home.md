@@ -13,6 +13,7 @@ Welcome to the AE.ScreenWorker wiki!
 [While](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki/WhileAction)<br>
 [WhileGetColor](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki/WhileGetColorAction)<br>
 [WhileGetColorCount](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki/WhileGetColorCountAction)<br>
+[WhileCompareNumber](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki/WhileCompareNumberAction)<br>
 [For](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki/ForAction)<br>
 [ForeachColor](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki/ForeachColorAction)<br>
 ### Conditions
