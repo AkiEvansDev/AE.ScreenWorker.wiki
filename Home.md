@@ -38,9 +38,10 @@ Welcome to the AE.ScreenWorker wiki!
 [CompareNumber](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki/CompareNumberAction)<br>
 [CompareText](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki/CompareTextAction)<br>
 [IsColor](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki/IsColorAction)<br>
-### Ocr
+### Ocr & Api 
 [ExtractText](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki/ExtractTextAction)<br>
 [ParseNumber](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki/ParseNumberAction)<br>
+[Translate](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki/TranslateAction)<br>
 ### Game
 [GameMove](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki/GameMoveAction)<br>
 [StartTimer](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki/StartTimerAction)<br>
