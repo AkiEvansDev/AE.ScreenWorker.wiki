@@ -30,7 +30,7 @@ Welcome to the AE.ScreenWorker wiki!
 [SetText](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki/SetTextAction)<br>
 [GetColor](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki/GetColorAction)<br>
 [GetColorCount](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki/GetColorCountAction)<br>
-[GetColorCount](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki/FindColorPositionAction)<br>
+[FindColorPosition](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki/FindColorPositionAction)<br>
 [Concat](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki/ConcatAction)<br>
 [GetArguments](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki/GetArgumentsAction)<br>
 ### Calculations
