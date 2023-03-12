@@ -61,7 +61,6 @@ Welcome to the AE.ScreenWorker wiki!
 [GetFileTableValue](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki/GetFileTableValueAction)<br>
 ### Other
 [Delay](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki/DelayAction)<br>
-[InfinityDelay](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki/InfinityDelayAction)<br>
 [Break](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki/BreakAction)<br>
 [Execute](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki/ExecuteAction)<br>
 [StartProcess](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki/StartProcessAction)<br>
