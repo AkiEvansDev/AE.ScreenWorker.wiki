@@ -1,2 +1,2 @@
 ### Logout discord bot.
-* **`Name`** - Login name.
+* **`Name`** - login name.
