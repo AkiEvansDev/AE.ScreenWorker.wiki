@@ -1,3 +1,3 @@
 ### Login with discord bot.
-* **`Name`** - login name.
+* **`Name`** - login name in app.
 * **`BotToken`** - authorization token.
