@@ -45,7 +45,9 @@ Welcome to the AE.ScreenWorker wiki!
 [Translate](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki/TranslateAction)<br>
 [StartDiscord](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki/StartDiscordAction)<br>
 [StopDiscord](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki/StopDiscordAction)<br>
+[DiscordClear](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki/DiscordClearAction)<br>
 [DiscordMessage](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki/DiscordMessageAction)<br>
+[DiscordScreen](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki/DiscordScreenAction)<br>
 ### Game
 [GameMove](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki/GameMoveAction)<br>
 [StartTimer](https://github.com/AkiEvansDev/AE.ScreenWorker/wiki/StartTimerAction)<br>
